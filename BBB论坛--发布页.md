@@ -1,2 +1,4 @@
 BBB论坛--发布页
-www.169bbb.com
+www.169bbb.xyz
+www.169bbb.top
+www.169bbb.site
