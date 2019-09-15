@@ -1,7 +1,3 @@
-BBB论坛--地址发布页
+BBB论坛--地址发布页--最新地址，不定时更新，请收藏好本页面，防止走失，本站永久免费。
 
-www.169bbb.xyz
-
-www.169bbb.top
-
-www.169bbb.site
+www.149bbb.top
